@@ -62,7 +62,7 @@ Download the latest release package from the **Releases** tab on the right:
 
 ## Installation Steps
 
-1. Download **`Blacklattice-FlexTracker-Standard-1.0-x64.zip`** from the [Releases](https://github.com/Blacklattice-Studio/FlexTracker/releases/tag/V1.0.0) page.
+1. Download **`Blacklattice-FlexTracker-Standard-1.0-x64.zip`** from the [Releases](https://github.com/Blacklattice-Studio/FlexTracker/releases/tag/v1.0.0) page.
 2. Extract the archive and copy the entire `FlexTracker` folder into your Disguise Designer project's `plugins\` directory (alongside `objects\`), so the entry file is located at:
    ```text
    <YourProject>\plugins\FlexTracker\index.html
