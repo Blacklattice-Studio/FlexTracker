@@ -13,8 +13,8 @@ FlexTracker automatically detects animated picture-in-picture windows in broadca
 ### Main Workspace (Planar 2D Tracking & Camera Assignment)
 ![FlexTracker Standard 1.0 Main UI](screenshots/01-flextracker-standard-ui.png)
 
-### Multi-Window Workflow Showcase
-![FlexTracker Multi-Window Showcase](screenshots/03-flextracker-multi-window-showcase.png)
+### Motion Review & Channel Activity Timeline
+![FlexTracker Motion Review](screenshots/03-flextracker-motion-review.png)
 
 ### Built-in About & Support Panel
 ![FlexTracker About & Support](screenshots/02-flextracker-about-support.png)
@@ -53,7 +53,7 @@ FlexTracker automatically detects animated picture-in-picture windows in broadca
 
 Download the latest release package from the **Releases** tab on the right:
 
-- **Version**: `v1.0.0` (`FlexTracker Standard 1.0`)
+- **Version**: `V1.0.0` (`FlexTracker Standard 1.0`)
 - **File**: `Blacklattice-FlexTracker-Standard-1.0-x64.zip`
 - **File Size**: `162.3 MB` (`170,169,241 bytes`)
 - **SHA-256**: `579729bf7cd733c057b2774d9da010a08bfc008c1c356e277e6a61265df576cc`
@@ -62,7 +62,7 @@ Download the latest release package from the **Releases** tab on the right:
 
 ## Installation Steps
 
-1. Download **`Blacklattice-FlexTracker-Standard-1.0-x64.zip`** from the [Releases](https://github.com/Blacklattice-Studio/FlexTracker/releases/tag/v1.0.0) page.
+1. Download **`Blacklattice-FlexTracker-Standard-1.0-x64.zip`** from the [Releases](https://github.com/Blacklattice-Studio/FlexTracker/releases/tag/V1.0.0) page.
 2. Extract the archive and copy the entire `FlexTracker` folder into your Disguise Designer project's `plugins\` directory (alongside `objects\`), so the entry file is located at:
    ```text
    <YourProject>\plugins\FlexTracker\index.html
