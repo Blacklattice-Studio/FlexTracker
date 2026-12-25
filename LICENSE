@@ -1,0 +1,33 @@
+FlexTracker Standard 1.0 — End-User License Agreement (Freeware)
+
+Copyright (c) 2026 Blacklattice. All rights reserved.
+
+1. Grant of License
+Blacklattice grants you a non-exclusive, non-transferable, royalty-free license
+to download, install, and use FlexTracker Standard 1.0 ("the Software") with
+Disguise Designer for personal, educational, and commercial live-event or
+broadcast productions.
+
+2. Restrictions
+You may NOT:
+- Decompile, disassemble, reverse-engineer, or attempt to derive the source code
+  or internal algorithms of the compiled binaries included in the Software.
+- Redistribute, sublicense, rent, lease, or sell the Software (or modified
+  versions of it) as a standalone product or bundled commercial offering without
+  prior written permission from Blacklattice.
+- Remove or alter any copyright, trademark, or attribution notices.
+
+3. Third-Party Components
+The Software bundles third-party open-source runtime components. Respective
+licenses and notices are included in the Runtime\Notices directory of the
+release package.
+
+4. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+BLACKLATTICE BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM
+THE USE OF THE SOFTWARE.
+
+5. Contact
+Support & inquiries: t.c@blacklattice.cn
